@@ -17,8 +17,8 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 # ==========================================
 # НАСТРОЙКИ КОНФИГУРАЦИИ (Данные из скриншотов)
 # ==========================================
-BOT_TOKEN = "8801932272:AAFQBRSHvpAqqV-gk677UDPhzosnMD2eIxI"
-ADMIN_CHAT_ID = 868157185  
+BOT_TOKEN = "YOUR TOKEN"
+ADMIN_CHAT_ID = 000000  
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN)
